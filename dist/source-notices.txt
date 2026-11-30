@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-11-29T16:10:01.659Z
+! Last modified: 2026-11-30T20:10:22.164Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -1228,8 +1228,8 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 # A hosts file that aims to get rid of ads, tracking, scams & badware on (mostly) Swedish websites
 # ----
 # title:          Frellwit's Swedish Hosts File
-# last updated:   2026-11-26 07:13:09 CET
-# entries:        1156
+# last updated:   2026-11-30 06:56:20 CET
+# entries:        1158
 # format:         hosts (hosts -- in hosts file format)
 # homepage:       https://github.com/lassekongo83/Frellwits-filter-lists/
 !
@@ -1676,12 +1676,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202611291607
+! Version: 202611302106
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 219349
-! Last modified: 2026-11-29T16:07:04+0000
+! Entries: 220676
+! Last modified: 2026-11-30T21:06:34+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
@@ -1712,8 +1712,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 28 November 2026 02:11:18 (UTC)
-# Number of unique domains: 81,683
+# Date: 30 November 2026 16:17:29 (UTC)
+# Number of unique domains: 80,616
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Project home page: https://github.com/StevenBlack/hosts
@@ -1944,6 +1944,7 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # fingerprints the browser and redirects to a shell command.
 # Source: https://github.com/StevenBlack/hosts/issues/3301
 # Delivery gates used by the same network (ClickFix landing pages)
+# Added November 30, 2026
 # End StevenBlack
 # Start adaway.org
 # AdAway default blocklist
@@ -4414,8 +4415,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Start KADhosts
 # Title: KADhosts
 # Description: Filtry chroniace przed roznego rodzaju przekretami i oszustwami, takimi jak np. subskrypcje SMS, wirusy i falszywe sklepy internetowe. Oprocz wlasnego zestawu, zawieraja one rowniez wpisy z list stworzonych przez takie zespoly jak np. CERT Polska, legalniewsieci.pl i KNF.
-# Last modified: Fri, 27 Nov 2026, 18:42 UTC+01:00
-# Version: 2026.11.27.3
+# Last modified: Mon, 30 Nov 2026, 02:42 UTC+01:00
+# Version: 2026.11.30.0
 # Expires: 2 days
 # Website: https://kadantiscam.netlify.app/
 # Based on: https://github.com/FiltersHeroes/KAD
@@ -5710,7 +5711,7 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # See below for acknowledgements.
 # Please forward any additions, corrections or comments by email to
 # hosts@someonewhocares.org
-# Last updated: Wed, 25 Nov 2026 at 16:17:26 GMT
+# Last updated: Sat, 28 Nov 2026 at 23:07:57 GMT
 # Use this file to prevent your computer from connecting to selected
 # internet hosts. This is an easy and effective way to protect you from
 # many types of spyware, reduces bandwidth use, blocks certain pop-up
@@ -5962,14 +5963,15 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:   Sat, 14 Nov 2026 10:45:03 GMT
-# entries:        3564
-# format:         hosts (hosts -- in hosts file format)
-# credits:        Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
-# this URL:       https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&mimetype=plaintext&useip=0.0.0.0
-# Patreon:        https://patreon.com/blocklist
-# other formats:  https://pgl.yoyo.org/adservers/formats.php
-# policy:         https://pgl.yoyo.org/adservers/policy.php
+# last updated:           Sun, 29 Nov 2026 13:53:29 GMT
+# entries:                3570
+# format:                 hosts (hosts -- in hosts file format)
+# credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
+# this URL:               https://pgl.yoyo.org/adservers/serverlist.php?addonName=eyeo-chromium-sdk&addonVersion=2.0.0&application=org.adblockplus.browser&applicationVersion=148.0.7778.167&platform=Android&platformVersion=1.0&lastVersion=0&disabled=false&downloadCount=0&safe=true&hostformat=hosts&mimetype=plaintext&useip=0.0.0.0
+# Patreon:                https://patreon.com/blocklist
+# other formats:          https://pgl.yoyo.org/adservers/formats.php
+# policy:                 https://pgl.yoyo.org/adservers/policy.php
+# malicious c2 domains::  https://domainintelligence.uk/
 #
 # start date:    Fri, 06 Jun 2003 00:00:00
 # 0.0.0.0 t.co
