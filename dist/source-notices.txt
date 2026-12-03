@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-02T04:15:11.262Z
+! Last modified: 2026-12-03T10:12:47.636Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -190,7 +190,6 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! https://github.com/AdguardTeam/AdguardFilters/issues/45953
 ! https://github.com/AdguardTeam/AdguardFilters/issues/41373
 ! https://github.com/uBlockOrigin/uAssets/issues/14204
-! https://github.com/uBlockOrigin/uAssets/issues/29952
 ! https://github.com/AdguardTeam/AdguardFilters/issues/151672
 ! https://github.com/AdguardTeam/AdguardFilters/issues/189226
 ! https://github.com/AdguardTeam/AdguardFilters/issues/184829
@@ -1676,12 +1675,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202612020506
+! Version: 202612031009
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 212381
-! Last modified: 2026-12-02T05:06:08+0000
+! Entries: 212858
+! Last modified: 2026-12-03T10:09:29+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
@@ -1712,8 +1711,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 30 November 2026 16:17:29 (UTC)
-# Number of unique domains: 80,616
+# Date: 03 December 2026 02:07:27 (UTC)
+# Number of unique domains: 80,608
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Project home page: https://github.com/StevenBlack/hosts
@@ -4415,8 +4414,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Start KADhosts
 # Title: KADhosts
 # Description: Filtry chroniace przed roznego rodzaju przekretami i oszustwami, takimi jak np. subskrypcje SMS, wirusy i falszywe sklepy internetowe. Oprocz wlasnego zestawu, zawieraja one rowniez wpisy z list stworzonych przez takie zespoly jak np. CERT Polska, legalniewsieci.pl i KNF.
-# Last modified: Mon, 30 Nov 2026, 02:42 UTC+01:00
-# Version: 2026.11.30.0
+# Last modified: Wed, 02 Dec 2026, 06:03 UTC+01:00
+# Version: 2026.12.2.0
 # Expires: 2 days
 # Website: https://kadantiscam.netlify.app/
 # Based on: https://github.com/FiltersHeroes/KAD
@@ -5711,7 +5710,7 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # See below for acknowledgements.
 # Please forward any additions, corrections or comments by email to
 # hosts@someonewhocares.org
-# Last updated: Sat, 28 Nov 2026 at 23:07:57 GMT
+# Last updated: Mon, 30 Nov 2026 at 23:48:54 GMT
 # Use this file to prevent your computer from connecting to selected
 # internet hosts. This is an easy and effective way to protect you from
 # many types of spyware, reduces bandwidth use, blocks certain pop-up
