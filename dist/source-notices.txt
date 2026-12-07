@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-06T16:09:20.013Z
+! Last modified: 2026-12-07T20:09:43.350Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -658,6 +658,9 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Source: https://adguardteam.github.io/AdguardFilters/SpywareFilter/sections/mobile.txt
 !
 ! https://github.com/AdguardTeam/AdguardForAndroid/issues/249
+!
+! NOTE: Specific apps
+!
 ! Apps of Naver Corp https://github.com/AdguardTeam/AdguardFilters/pull/100824
 ! xiaomi
 ! xiaomi mi band app
@@ -1237,8 +1240,8 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 ! Title: hostsVN
 ! Description: The filter contains ad and tracking networks in Vietnam.
-! Last modified: 11 Nov 2026 14:29 UTC+7
-! Version: 2611111429
+! Last modified: 06 Dec 2026 23:08 UTC+7
+! Version: 2612062308
 ! Blocked: 857 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
@@ -1249,9 +1252,9 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 ! Title: hostsVN Threat
 ! Description: Only include threat domains
-! Last modified: 08 Nov 2026 22:51 UTC+7
-! Version: 2611082251
-! Blocked: 4.900 rules
+! Last modified: 06 Dec 2026 23:08 UTC+7
+! Version: 2612062308
+! Blocked: 4.903 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -1675,12 +1678,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202612061706
+! Version: 202612072107
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 213891
-! Last modified: 2026-12-06T17:06:17+0000
+! Entries: 215588
+! Last modified: 2026-12-07T21:07:34+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
