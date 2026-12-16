@@ -1,30 +1,30 @@
 {
   "name": "Rossi consolidated DNS blocklist",
-  "generated_at": "2026-12-15T05:10:26+00:00",
-  "checked_at": "2026-12-15T05:10:26+00:00",
-  "input_rule_lines": 618919,
-  "exact_duplicates_removed": 109811,
-  "redundant_plain_subdomain_rules_removed": 12295,
+  "generated_at": "2026-12-16T03:44:44+00:00",
+  "checked_at": "2026-12-16T03:44:44+00:00",
+  "input_rule_lines": 616566,
+  "exact_duplicates_removed": 109686,
+  "redundant_plain_subdomain_rules_removed": 12283,
   "badfilter_rules_preserved": 5,
   "disabled_plain_parents_excluded_from_pruning": 4,
-  "output_rule_lines": 496813,
+  "output_rule_lines": 494597,
   "exception_rules_preserved": 216,
-  "rules_sha256": "4e2d6567eb9875da5b430a1cfabb1fe5ebbdadb32ea8374c9dd67fb65320ca19",
-  "feed_sha256": "c6bccddd151561ef9ca25beb11466488c86667455715b66eed93971061b28a33",
+  "rules_sha256": "d8046de72a4199e7fc6196d1701daec07173525927d9811f001cc6cb11e3ec38",
+  "feed_sha256": "c0eba1f4e3afa185c5fbba7e4bdf44d8c3fb0a0d8c1c847eeb49304dc11237fa",
   "sources": [
     {
       "name": "AdGuard DNS filter",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "bytes": 5040174,
-      "sha256": "0122a34892a3bd5f2a84cbe5739a99c94447a829b507293c0c8a544ccf96d7d9",
-      "rule_lines": 205996
+      "bytes": 5047747,
+      "sha256": "9b3d650eb706accb41dae4055914528a1178b821e66bfa6abbc07a9a631530f7",
+      "rule_lines": 206334
     },
     {
       "name": "OISD Full",
       "url": "https://big.oisd.nl",
-      "bytes": 4944196,
-      "sha256": "2b2956e27500eed62d43042a57e92c955433c06978ca5b409437512c24b8f62c",
-      "rule_lines": 219895
+      "bytes": 4886014,
+      "sha256": "1389315e62da2cfaffd49c237b064003ce116c14bddee11fd83fc8144d35b323",
+      "rule_lines": 217204
     },
     {
       "name": "1Hosts Lite",
