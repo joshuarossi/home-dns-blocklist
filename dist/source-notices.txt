@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-25T14:08:27.496Z
+! Last modified: 2026-12-26T14:07:11.987Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -534,6 +534,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 !+ PLATFORM(ios)
 !+ PLATFORM(ios)
+! BIGO Ads
 !----- For HTTPS websites when HTTPS filtering is disabled ------
 !----------------------------------------------------------------
 !
@@ -1682,12 +1683,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202612251507
+! Version: 202612261415
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 217914
-! Last modified: 2026-12-25T15:07:34+0000
+! Entries: 218318
+! Last modified: 2026-12-26T14:15:23+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
