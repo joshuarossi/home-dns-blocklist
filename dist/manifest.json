@@ -1,30 +1,30 @@
 {
   "name": "Rossi consolidated DNS blocklist",
-  "generated_at": "2026-12-26T14:54:47+00:00",
-  "checked_at": "2026-12-26T14:54:47+00:00",
-  "input_rule_lines": 621659,
-  "exact_duplicates_removed": 110656,
-  "redundant_plain_subdomain_rules_removed": 12447,
+  "generated_at": "2026-12-27T15:21:47+00:00",
+  "checked_at": "2026-12-27T15:21:47+00:00",
+  "input_rule_lines": 616645,
+  "exact_duplicates_removed": 110926,
+  "redundant_plain_subdomain_rules_removed": 12443,
   "badfilter_rules_preserved": 5,
   "disabled_plain_parents_excluded_from_pruning": 4,
-  "output_rule_lines": 498556,
+  "output_rule_lines": 493276,
   "exception_rules_preserved": 216,
-  "rules_sha256": "9d1e338ef28f0a622c5b902496e1e2428543cbaced4ced4cbfbbc9041349b562",
-  "feed_sha256": "e52f48fb20efd8db4c90c7d17137378cb8db98281de24ac7f9257a8acfac235b",
+  "rules_sha256": "f3c09f69ad88e19849c604365233f09280791640d995756e6f66da43ddf08098",
+  "feed_sha256": "ed80fa56d9e0725fdbb2244a68b9031cb9fcbf8b4ae3ce8089102d2b9e28cb0d",
   "sources": [
     {
       "name": "AdGuard DNS filter",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "bytes": 5103658,
-      "sha256": "ad8c199f066b65132657af87b63c76d1d2f5a49e20d41041f449c1cdad689612",
-      "rule_lines": 209093
+      "bytes": 5112624,
+      "sha256": "d615c75be0a420fbda261e210c21153bbf7788e743e9129913c0d09ca8303456",
+      "rule_lines": 209494
     },
     {
       "name": "OISD Full",
       "url": "https://big.oisd.nl",
-      "bytes": 4912326,
-      "sha256": "3fdcc873ab0a87666dce6869dafda97edee7a5070ba1d6d14c9f90e863b59f1b",
-      "rule_lines": 218318
+      "bytes": 4923512,
+      "sha256": "ec0518c417486f42bd6e2cb1c459081f40b5f9e46a9de6f3dec92584a793e295",
+      "rule_lines": 218829
     },
     {
       "name": "1Hosts Lite",
@@ -36,9 +36,9 @@
     {
       "name": "Steven Black",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "bytes": 2768677,
-      "sha256": "28f17709a4aaa2de035dc7f8e33d7bb504c32364ef599ce0d1d2c87174571c1a",
-      "rule_lines": 91988
+      "bytes": 2595722,
+      "sha256": "12cb67399844e296c5b9b73ce7e139131f248d887a4909e296b6098ab9e03dd5",
+      "rule_lines": 86062
     }
   ],
   "local_rules": {
