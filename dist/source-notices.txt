@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-27T14:07:15.422Z
+! Last modified: 2026-12-28T18:10:22.584Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -885,8 +885,6 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 ! Eyepin : post.eyepinnews.com disguised trackers
 !
-! Company name: Eyepin
-!
 ! Fathom : fathomdns.com disguised trackers
 !
 ! Company name: Fathom
@@ -1243,8 +1241,8 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 ! Title: hostsVN
 ! Description: The filter contains ad and tracking networks in Vietnam.
-! Last modified: 22 Dec 2026 16:02 UTC+7
-! Version: 2612221602
+! Last modified: 28 Dec 2026 22:27 UTC+7
+! Version: 2612282227
 ! Blocked: 857 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
@@ -1255,8 +1253,8 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 !
 ! Title: hostsVN Threat
 ! Description: Only include threat domains
-! Last modified: 22 Dec 2026 16:02 UTC+7
-! Version: 2612221602
+! Last modified: 28 Dec 2026 22:27 UTC+7
+! Version: 2612282227
 ! Blocked: 4.904 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
@@ -1683,12 +1681,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202612271409
+! Version: 202612281815
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 218829
-! Last modified: 2026-12-27T14:09:24+0000
+! Entries: 219455
+! Last modified: 2026-12-28T18:15:48+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
