@@ -5,7 +5,7 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-30T16:09:24.683Z
+! Last modified: 2026-12-31T16:09:10.351Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -1681,12 +1681,12 @@ URL: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
 SOURCE: OISD Full
 URL: https://big.oisd.nl
-! Version: 202612301607
+! Version: 202612311507
 ! Title: oisd big
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 220482
-! Last modified: 2026-12-30T16:07:17+0000
+! Entries: 220788
+! Last modified: 2026-12-31T15:07:11+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
@@ -1717,8 +1717,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 28 December 2026 19:17:12 (UTC)
-# Number of unique domains: 85,523
+# Date: 31 December 2026 15:01:11 (UTC)
+# Number of unique domains: 85,916
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Project home page: https://github.com/StevenBlack/hosts
@@ -4214,8 +4214,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # End Badd-Boyz-Hosts
 # Start hostsVN
 # Title: hostsVN
-# Last modified: 28 Dec 2026 22:27 UTC+7
-# Version: 2612282227
+# Last modified: 29 Dec 2026 11:12 UTC+7
+# Version: 2612291112
 # Blocked: 1.757 domains
 # Only include advertisers in Vietnam
 # Homepage: https://bigdargon.github.io/hostsVN/
@@ -4422,8 +4422,8 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 # Start KADhosts
 # Title: KADhosts
 # Description: Filtry chroniace przed roznego rodzaju przekretami i oszustwami, takimi jak np. subskrypcje SMS, wirusy i falszywe sklepy internetowe. Oprocz wlasnego zestawu, zawieraja one rowniez wpisy z list stworzonych przez takie zespoly jak np. CERT Polska, legalniewsieci.pl i KNF.
-# Last modified: Mon, 28 Dec 2026, 16:45 UTC+00:00
-# Version: 2026.12.28.0
+# Last modified: Thu, 31 Dec 2026, 14:36 UTC+00:00
+# Version: 2026.12.31.0
 # Expires: 2 days
 # Website: https://kadantiscam.netlify.app/
 # Based on: https://github.com/FiltersHeroes/KAD
@@ -5972,11 +5972,11 @@ URL: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Sun, 29 Nov 2026 13:53:29 GMT
-# entries:                3570
+# last updated:           Tue, 29 Dec 2026 11:22:49 GMT
+# entries:                3572
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
-# this URL:               https://pgl.yoyo.org/adservers/serverlist.php?addonName=eyeo-chromium-sdk&addonVersion=2.0.0&application=org.adblockplus.browser&applicationVersion=148.0.7778.167&platform=Android&platformVersion=1.0&lastVersion=0&disabled=false&downloadCount=0&safe=true&hostformat=hosts&mimetype=plaintext&useip=0.0.0.0
+# this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&mimetype=plaintext&useip=0.0.0.0
 # Patreon:                https://patreon.com/blocklist
 # other formats:          https://pgl.yoyo.org/adservers/formats.php
 # policy:                 https://pgl.yoyo.org/adservers/policy.php
